@@ -39,21 +39,9 @@
 ![Hugo](https://img.shields.io/badge/Hugo-black.svg?style=for-the-badge&logo=Hugo) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
 <br>
 <hr style="display: none;">
-
-
-
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=31laejaazkw667hb4rfm56ypjcse&cover_image=true&theme=novatorem&bar_color=bb00ff&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
 <br>
-
-<img src="https://media.giphy.com/media/3oEjHWpiVIOGXT5l9m/giphy.gif" width="300" >
-
 </br>
 
-
-### Daily Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
 
 
 
