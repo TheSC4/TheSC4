@@ -1,22 +1,34 @@
+<p>
+  <a href="https://thesc4.github.io/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=thesc4&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109164436%3Fu%3Defe49481169031b43fd506fc512966756ffe423c%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=thesc4&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109164436%3Fu%3Defe49481169031b43fd506fc512966756ffe423c%26v%3D4&amp;mode=light" alt="thesc4 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-<h2> Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">, I'm Savvy <img src="https://media.giphy.com/media/WSeSrlBkcU8TRrS7pT/giphy.gif" width="50"></h2>
-<img align="right" src="https://github.com/rajaprerak/rajaprerak/blob/master/developer.gif" alt="Coder GIF" width="400" height="330" >
+<p>
+  <a href="https://thesc4.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="thesc4.github.io" height="32"></picture></a>
+  <a href="https://github.com/thesc4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@thesc4" height="32"></picture></a>
+  <a href="https://github.com/TheSC4/Network-sniffer-cybersecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Network-sniffer-cybersecurity&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Network-sniffer-cybersecurity&amp;mode=light" alt="Network-sniffer-cybersecurity" height="32"></picture></a>
+  <a href="https://github.com/thesc4?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thesc4&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thesc4&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thesc4&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Ubuntu&color=%2336BCF7&vCenter=true&height=35&lines=root%40SC~%23+whoami;%E2%9C%93+Student;%E2%9C%93+System+Programmer;%E2%9C%93+Developer+;%E2%9C%93++;%E2%9C%93++)](https://git.io/typing-svg)
+<p>
+  <a href="https://github.com/TheSC4/Network-sniffer-cybersecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=0&amp;r=Network-sniffer-cybersecurity&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=0&amp;r=Network-sniffer-cybersecurity&amp;mode=light" alt="Network-sniffer-cybersecurity" width="49%"></picture></a>&nbsp;<a href="https://github.com/TheSC4/desk-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=1&amp;r=desk-hub&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=1&amp;r=desk-hub&amp;mode=light" alt="desk-hub" width="49%"></picture></a>
+</p>
 
-> [!NOTE]\
-> 💻 **Things I do**
-> - System Programming 
-> - Networking
-> - Reverse Engineering
-   
-🛠**Tech Stack**
+<p>
+  <a href="https://github.com/TheSC4/safewalk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=2&amp;r=safewalk&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=2&amp;r=safewalk&amp;mode=light" alt="safewalk" width="49%"></picture></a>&nbsp;<a href="https://github.com/TheSC4/c-cube-starter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=3&amp;r=c-cube-starter&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thesc4&amp;skin=blueprint-cad&amp;i=3&amp;r=c-cube-starter&amp;mode=light" alt="c-cube-starter" width="49%"></picture></a>
+</p>
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)  ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Hugo](https://img.shields.io/badge/Hugo-black.svg?style=for-the-badge&logo=Hugo) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-</br>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thesc4&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thesc4&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
+<p>
+  <a href="https://github.com/thesc4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=thesc4&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=thesc4&amp;skin=blueprint-cad&amp;mode=light" alt="thesc4's contribution space shooter" width="100%"></picture></a>
+</p>
 
-
-
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thesc4">GitSkins</a></sub>
